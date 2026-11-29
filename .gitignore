@@ -1,0 +1,18 @@
+# Python & Build Artifacts
+LibCore/.venv/
+LibCore/build/
+LibCore/dist/
+**/__pycache__/
+*.pyc
+*.pyo
+*.spec
+
+# Runtime Local Data (auto-generated on first run)
+LibCore/library_data.json
+LibCore/libcore_config.json
+
+# Local Editor & Document Files
+.vscode/
+*.docx
+*.pdf
+~$*
